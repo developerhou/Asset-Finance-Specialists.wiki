@@ -49,7 +49,7 @@
 ### Deployment:
 
 #### AWS:
-- Deploy the backend on platforms like AWS Lambda.
+- Deploy the backend on platforms like AWS Lambda with API Gateway.
 - Deploy the frontend on platforms like AWS CloudFront.
 
 #### Environment Variables:
